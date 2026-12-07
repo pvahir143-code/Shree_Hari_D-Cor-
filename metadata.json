@@ -1,0 +1,6 @@
+{
+  "name": "શ્રીહરિ D'COR - Showroom ERP",
+  "description": "Home decor and furnishing showroom ERP for Shree Hari D'Cor (The Creative Homes) — managing parties, site measurements, catalog rates, quotations, tailor job cards, and billing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
